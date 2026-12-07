@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "noscroll",
+  "version": "${version}",
+  "name": "No Scroll",
+  "description": "Turn mouse scrolling into clicks. Scroll-click with left, right, or dual (down = left, up = right) modes, with configurable sensitivity.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.noscroll.NoScrollMod"],
+    "modmenu": ["dev.noscroll.ModMenuIntegration"]
+  },
+  "mixins": ["noscroll.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": { "modmenu": "*" }
+}
